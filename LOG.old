@@ -1,0 +1,50 @@
+2026/06/17-12:53:28.754 2a01 Reusing MANIFEST /Users/ahmnouira/Library/Application Support/Google/Chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/MANIFEST-000001
+2026/06/17-12:53:28.754 2a01 Recovering log #4805
+2026/06/17-12:53:28.754 2a01 Reusing old log /Users/ahmnouira/Library/Application Support/Google/Chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/004805.log 
+2026/06/17-13:42:33.460 2a05 Level-0 table #4809: started
+2026/06/17-13:42:33.467 2a05 Level-0 table #4809: 1973366 bytes OK
+2026/06/17-13:42:33.484 2a05 Delete type=0 #4805
+2026/06/17-13:42:33.485 2a05 Compacting 4@0 + 3@1 files
+2026/06/17-13:42:33.503 2a05 Generated table #4810@0: 25 keys, 2344531 bytes
+2026/06/17-13:42:33.516 2a05 Generated table #4811@0: 7 keys, 2483038 bytes
+2026/06/17-13:42:33.518 2a05 Generated table #4812@0: 1 keys, 570 bytes
+2026/06/17-13:42:33.518 2a05 Compacted 4@0 + 3@1 files => 4828139 bytes
+2026/06/17-13:42:33.521 2a05 compacted to: files[ 0 3 2 0 0 0 0 ]
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4809
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4799
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4798
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4806
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4797
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4801
+2026/06/17-13:42:33.522 2a05 Delete type=2 #4803
+2026/06/17-16:55:44.073 2a05 Level-0 table #4814: started
+2026/06/17-16:55:44.089 2a05 Level-0 table #4814: 1718258 bytes OK
+2026/06/17-16:55:44.092 2a05 Delete type=0 #4808
+2026/06/17-17:10:35.005 2a05 Level-0 table #4816: started
+2026/06/17-17:10:35.014 2a05 Level-0 table #4816: 2108602 bytes OK
+2026/06/17-17:10:35.015 2a05 Delete type=0 #4813
+2026/06/17-17:28:53.115 2a05 Level-0 table #4818: started
+2026/06/17-17:28:53.126 2a05 Level-0 table #4818: 2122153 bytes OK
+2026/06/17-17:28:53.130 2a05 Delete type=0 #4815
+2026/06/17-17:52:51.852 2a05 Level-0 table #4820: started
+2026/06/17-17:52:51.861 2a05 Level-0 table #4820: 2072950 bytes OK
+2026/06/17-17:52:51.866 2a05 Delete type=0 #4817
+2026/06/17-17:52:51.873 2a05 Compacting 4@0 + 3@1 files
+2026/06/17-17:52:51.893 2a05 Generated table #4821@0: 25 keys, 2347766 bytes
+2026/06/17-17:52:51.907 2a05 Generated table #4822@0: 7 keys, 2483038 bytes
+2026/06/17-17:52:51.908 2a05 Generated table #4823@0: 1 keys, 566 bytes
+2026/06/17-17:52:51.908 2a05 Compacted 4@0 + 3@1 files => 4831370 bytes
+2026/06/17-17:52:51.913 2a05 compacted to: files[ 0 3 2 0 0 0 0 ]
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4818
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4820
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4812
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4811
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4810
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4814
+2026/06/17-17:52:51.913 2a05 Delete type=2 #4816
+2026/06/17-18:09:11.423 2a05 Level-0 table #4825: started
+2026/06/17-18:09:11.434 2a05 Level-0 table #4825: 2107151 bytes OK
+2026/06/17-18:09:11.436 2a05 Delete type=0 #4819
+2026/06/17-18:19:16.761 2a05 Level-0 table #4827: started
+2026/06/17-18:19:16.772 2a05 Level-0 table #4827: 2158186 bytes OK
+2026/06/17-18:19:16.773 2a05 Delete type=0 #4824
